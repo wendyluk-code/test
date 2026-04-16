@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+}
+
+/* AI 聊天气泡动画 */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes bounce {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-6px); }
+}
+
+/* 组件选择器浮层动画 */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* 隐藏手机 Mock 滚动条（保留滚动功能） */
+.phone-scroll-container {
+  scrollbar-width: none; /* Firefox */
+}
+.phone-scroll-container::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }
+.phone-scroll-container::-webkit-scrollbar-track { display: none !important; background: transparent !important; width: 0 !important; height: 0 !important; }
+.phone-scroll-container::-webkit-scrollbar-thumb { display: none !important; background: transparent !important; width: 0 !important; height: 0 !important; }
